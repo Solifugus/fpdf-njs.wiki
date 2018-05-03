@@ -9,3 +9,10 @@ I tested this on Windows 10 and Debian Linux.  It works fine except that I have 
 
 # Current Status
 It works, generally.  However, I have not tested every method and so there are bound to be some bugs to discover and fix as I run into them (or someone else does and lets me know).  
+
+Things I know are not working are listed below.  These will be easy to fix but I haven't yet had the need and have so many other things to do.
+* Compression
+* Binary (inclusion of images)
+
+# Roadmap
+Most likely, I will just fix and add features as I come across them.  
